@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "title": {
+    "en": "AgentSQLX",
+    "zh": "AgentSQLX"
+  },
+  "description": {
+    "en": "SQL database tools for DeepSeek Harness",
+    "zh": "面向 DeepSeek Harness 的 SQL 数据库工具"
+  },
+  "metadata": {
+    "categories": {
+      "database": {
+        "title": {
+          "en": "Databases",
+          "zh": "数据库"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-sqlx-mcp",
+      "title": {
+        "en": "SQLX MCP",
+        "zh": "SQLX MCP"
+      },
+      "description": {
+        "en": "Browse schemas and query SQL databases from DeepSeek Harness through SQL MCP Server.",
+        "zh": "在 DeepSeek Harness 中通过 SQL MCP Server 浏览数据库结构并执行 SQL 查询。"
+      },
+      "author": "AgentSQLX",
+      "homepage": "https://github.com/AgentSQLX/sqlx-mcp-server/tree/main/plugins/dsh#readme",
+      "repository": {
+        "url": "https://github.com/AgentSQLX/sqlx-mcp-server",
+        "directory": "plugins/dsh"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+CiAgPHRpdGxlPkFnZW50U1FMWDwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJhc2UiIHgyPSIwLjg1IiB5Mj0iMSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiMxMTI2NDUiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDYwZDIyIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJkb3duIiB4MT0iMC4yNCIgeTE9IjAuMDUiIHgyPSIwLjc3IiB5Mj0iMSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiMxNzVCOTkiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIwLjYiIHN0b3AtY29sb3I9IiMzOThDRkMiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNzk2RkZGIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJ1cCIgeDE9IjAuMiIgeTE9IjEiIHgyPSIwLjg3IiB5Mj0iMCI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiMwOEI1RUEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNUJGRkREIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgZmlsbD0idXJsKCNiYXNlKSIvPgogIDxwYXRoIGZpbGw9InVybCgjZG93bikiIGQ9Ik0yMTggMTExUTIzMCA4NiAyNTYgODZRMjgyIDg2IDI5NCAxMTFMNDQ2IDM4NlE0NTUgNDAyIDQzNiA0MDJIMzc2UTM2MyA0MDIgMzU3IDM5MEwyMzIgMTQ4WiIvPgogIDxwYXRoIGZpbGw9InVybCgjdXApIiBkPSJNMzA3IDEzNC41MlEyOTYgMTE3IDI4MCAxNDhMMTU1IDM5MFExNDkgNDAyIDEzNiA0MDJINzZRNTcgNDAyIDY2IDM4NkwyMTggMTExUTIzMCA4NiAyNTYgODZRMjgyIDg2IDI5NCAxMTFaIi8+CiAgPGcgZmlsbD0iIzYwZjhkYSI+CiAgICA8ZWxsaXBzZSBjeD0iMjU2IiBjeT0iMzEwIiByeD0iNDQiIHJ5PSIxNiIvPgogICAgPHBhdGggZD0iTTIxMiAzMzNRMjU2IDM1NSAzMDAgMzMzVjM1MkMzMDAgMzcyIDIxMiAzNzIgMjEyIDM1MloiLz4KICAgIDxwYXRoIGQ9Ik0yMTIgMzcxUTI1NiAzOTMgMzAwIDM3MVYzODdDMzAwIDQwNyAyMTIgNDA3IDIxMiAzODdaIi8+CiAgPC9nPgo8L3N2Zz4K",
+      "metadata": {
+        "category": "database",
+        "keywords": [
+          "SQLX",
+          "数据库",
+          "查询",
+          "dsh-plugin",
+          "deepseek-harness",
+          "mcp",
+          "sql",
+          "database",
+          "mysql",
+          "postgresql",
+          "sqlite",
+          "sql-server",
+          "clickhouse"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1798636825,
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-rc.2 <0.5.0-0"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgentSQLX/sqlx-mcp-server",
+            "commit": "91158b3ef5a94875d1a684ed2b08a5fe6d15f733",
+            "path": "plugins/dsh"
+          }
+        }
+      ]
+    }
+  ]
+}
