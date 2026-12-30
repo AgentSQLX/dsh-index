@@ -26,8 +26,8 @@
         "zh": "SQLX MCP"
       },
       "description": {
-        "en": "Browse schemas and query SQL databases from DeepSeek Harness through SQL MCP Server.",
-        "zh": "在 DeepSeek Harness 中通过 SQL MCP Server 浏览数据库结构并执行 SQL 查询。"
+        "en": "Browse schemas and query SQL databases with OAuth on Desktop and Web or a dedicated MCP token.",
+        "zh": "在桌面版或 Web 版插件页通过 OAuth 连接 SQL MCP Server，浏览表结构并查询数据，也支持 MCP 令牌。"
       },
       "author": "AgentSQLX",
       "homepage": "https://github.com/AgentSQLX/sqlx-mcp-server/tree/main/plugins/dsh#readme",
@@ -55,6 +55,19 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1798654299,
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-rc.2 <0.5.0-0"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgentSQLX/sqlx-mcp-server",
+            "commit": "34b9e98c1821b217f84c7b7dc17e013c9ac859fd",
+            "path": "plugins/dsh"
+          }
+        },
         {
           "version": "0.1.1",
           "publishTimestamp": 1798636825,
